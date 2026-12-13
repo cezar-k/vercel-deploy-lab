@@ -7,6 +7,7 @@ export default function Home() {
   return (
     <main>
       <h1>{greeting}</h1>
+      <p>Built during the Building with AI agents course.</p>
       <Suspense fallback={<p>Loading date…</p>}>
         <Today />
       </Suspense>
